@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Listes de cartes – UI Kit</title>
+
+  <!-- Bootswatch Vapor -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.2/dist/vapor/bootstrap.min.css" />
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body>
+
+  <main class="container py-5">
+    <h1 class="mb-5">Listes évènements + participants </h1>
+
+    <!-- ===== Liste Événements ===== -->
+    <section class="mb-5">
+      <h2 class="h4 mb-3">Événements</h2>
+      <div class="row row-cols-1 row-cols-md-3 g-4">
+        <!-- Carte Événement #1 -->
+        <div class="col">
+          <div class="card h-100">
+            <img src="https://picsum.photos/400/200?random=11" class="card-img-top" alt="Image événement">
+            <div class="card-body">
+              <h5 class="card-title">Concert Electro Night</h5>
+              <p class="card-text">Samedi 14 septembre – Paris</p>
+              <span class="badge bg-primary">Musique</span>
+            </div>
+            <div class="card-footer text-muted">
+              120 participants
+            </div>
+          </div>
+        </div>
+        <!-- TODO: Duplique d’autres cartes -->
+      </div>
+    </section>
+
+    <!-- ===== Liste Participants ===== -->
+    <section>
+      <h2 class="h4 mb-3">Participants</h2>
+      <div class="list-group">
+        <!-- Carte Participant #1 -->
+        <div class="list-group-item">
+          <div class="d-flex align-items-center gap-3">
+            <img src="assets/fond-écran-dark-fantasy_fairy.jpg" 
+                 class="rounded-circle" width="60" height="60" alt="Avatar">
+            <div>
+              <h5 class="mb-1">Cheche</h5>
+              <p class="mb-1 text-secondary">Développeuse web en herbe</p>
+            </div>
+            <a href="#" class="btn btn-sm btn-outline-primary ms-auto">Voir profil</a>
+          </div>
+        </div>
+        <!-- TODO: Duplique pour d’autres participants -->
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="py-4 text-center text-secondary">
+    <small>Listes de cartes – Bootswatch Vapor</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

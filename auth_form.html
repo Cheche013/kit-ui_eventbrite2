@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Authentification – UI Kit</title>
+
+  <!-- Bootswatch Vapor -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.2/dist/vapor/bootstrap.min.css" />
+  <!-- Ton CSS perso (laisse vide pour l’instant) -->
+  <link rel="stylesheet" href="assets/style.css" />
+</head>
+<body class="d-flex flex-column min-vh-100">
+
+  <!-- (Optionnel) Navbar de démo : tu peux la retirer si tu veux une page “pure” -->
+  <!-- <nav class="navbar navbar-expand-lg bg-dark" data-bs-theme="dark">...</nav> -->
+
+  <main class="container py-5">
+    <div class="row justify-content-center">
+      <div class="col-12 col-md-6 col-lg-5">
+
+        <!-- ===== CARD AUTH ===== -->
+        <div class="card shadow-sm">
+          <div class="card-body p-4 p-md-5">
+            <!-- Titre + sous-texte -->
+            <header class="mb-4 text-center">
+              <h1 class="h3 mb-1">Se connecter</h1>
+              <p class="text-secondary mb-0">Accède à ton compte pour créer ou gérer tes événements.</p>
+            </header>
+
+            <!-- ===== FORM ===== -->
+            <form novalidate>
+              <!-- Email -->
+              <div class="form-floating mb-3">
+                <input type="email" class="form-control" id="authEmail" placeholder="name@example.com" required>
+                <label for="authEmail">Adresse email</label>
+                <!-- message d’aide/erreur (facultatif) -->
+                <div class="form-text">Nous ne partagerons jamais votre email.</div>
+              </div>
+
+              <!-- Mot de passe -->
+              <div class="form-floating mb-3">
+                <input type="password" class="form-control" id="authPassword" placeholder="Mot de passe" required>
+                <label for="authPassword">Mot de passe</label>
+              </div>
+
+              <!-- Souvenir + lien mot de passe oublié -->
+              <div class="d-flex justify-content-between align-items-center mb-4">
+                <div class="form-check">
+                  <input class="form-check-input" type="checkbox" value="" id="rememberMe">
+                  <label class="form-check-label" for="rememberMe">
+                    Se souvenir de moi
+                  </label>
+                </div>
+                <a class="link-light" href="#reset">Mot de passe oublié ?</a>
+              </div>
+
+              <!-- CTA principal -->
+              <button class="btn btn-primary w-100" type="submit">Connexion</button>
+
+              <!-- Lien secondaire -->
+              <p class="text-center text-secondary mt-4 mb-0">
+                Pas encore de compte ?
+                <a class="link-light" href="#signup">Créer un compte</a>
+              </p>
+            </form>
+          </div>
+        </div>
+        <!-- ===== /CARD AUTH ===== -->
+
+        <!-- (Optionnel) Alertes de feedback -->
+        <div class="alert alert-danger mt-3" role="alert">Identifiants incorrects.</div> -->
+        <div class="alert alert-success mt-3" role="alert">Mot de passe réinitialisé, vérifie tes emails.</div> -->
+
+      </div>
+    </div>
+  </main>
+
+  <footer class="mt-auto py-4 text-center text-secondary">
+    <small>Exemple d’authentification – Bootswatch Vapor</small>
+  </footer>
+
+  
+</body>
+</html>
